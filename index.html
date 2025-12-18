@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khima dental</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <label>
+      <input type="checkbox">
+      <div class="menu-bar" title="Toggle navigation menu">
+        <span class="top-line bar"></span>
+        <span class="middle-line bar"></span>
+        <span class="bottom-line bar"></span>
+      </div>
+      <div class="menu-card">
+        <h1>Menu</h1>
+        <ul>
+          <li><a href="#"><img src="project-icons/home-page-icon.png" alt="">Home</a></li>
+          <li><a href="#"><img src="project-icons/profile-icon(gif).gif" alt="">Profile</a></li>
+          <li><a href="#"><img src="project-icons/notification-icon.png" alt="">Notifications</a></li>
+          <li><a href="#"><img src="project-icons/message-icon.png" alt="">Messages</a></li>
+          <li><a href="#"><img src="project-icons/downloads-icon.png" alt="">Downloads</a></li>
+          <li><a href="#"><img src="project-icons/history-icon.png" alt="">History</a></li>
+        </ul>
+      </div>
+    </label>
+    <div class="options">
+      <button id="themeToggle" title="Toggle to dark/ light mode">Change Theme</button>
+      <ul class="right-links">
+        <li><a href="#"><img src="project-icons/help-icon.png" alt="help icon">Help</a></li>
+        <li><a href="#"><img src="project-icons/settings-icon.png" alt="settings icon">Settings</a></li>
+      </ul>
+    </div>
+    <div class="header-container">
+      <div class="sub-container">
+        <div class="header-content">
+          <div class="header-text">
+            <h1 id="heading1">Welcome to our page</h1>
+            <p>Please click the button below to proceed to sign up</p>
+            <a href ="project-pages/warning-page.html"><button>Sign up</button></a>
+          </div>
+          <div class="image-holder"><img src="project-images/autumn-road.jpg" alt="autumn road image"></div>
+        </div>
+      </div>
+    </div>
+    <div class="sub-container">
+      <h2>We're encouraged by your trust</h2>
+      <div class="illustration-box-container">
+        <div class="illustration-box">
+          <img src="project-images/blurred-background.jpg" alt="blurred background image">
+          <div class="subtext">We all strive to thrive and that's the structure!</div>
+        </div>
+        <div class="illustration-box">
+          <img src="project-images/city-image.jpg" alt="city image">
+          <div class="subtext">Hardwork pays but with no skill, you're forever enslaved</div>
+        </div>
+        <div class="illustration-box">
+          <img src="project-images/celebration-lights.jpg" alt="celebration lights image">
+          <div class="subtext">We offer you the ultimate tech skills you require to thrive</div>
+        </div>
+        <div class="illustration-box">
+          <img src="project-images/smiling-gentleman.jpg" alt="smiling gentleman image">
+          <div class="subtext">Beneficiaries are smiling, you are hiding! Show up champ!!</div>
+        </div>
+      </div>
+    </div>
+    <div class="quote-container">
+      <div class="sub-container">
+        <p class="quote-text"> 
+          Life is not always rewarding those who work hard or smart. Sometimes it's those who always show up!- Stainton Makale
+        </p>
+      </div>
+    </div>
+    <div class="sub-container">
+      <div class="alert-message-container">
+        <div class="alert-message">
+          <p>
+            There aint coming the right time. The time is now so take a leap of faith and click that button.
+          </p>
+          <button class="signUpButton" onclick="showMessage()">Sign up</button>
+        </div>
+        <p id="message"></p>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="sub-container">
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Copyright@2025</a></li>
+          <li><a href="#themeToggle">Back to top</a></li>
+          <li><a href="#">Learn More</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <script>
+      document.getElementById("themeToggle").onclick = function () {
+      document.body.classList.toggle("dark-mode");
+      };
+
+
+      function showMessage() {
+        if(document.getElementById("message").textContent === "Mission accomplished! You're in!😂 Try changing the theme too😁") {
+          document.getElementById("message").textContent = "";
+        } else{
+          document.getElementById("message").textContent = "Mission accomplished! You're in!😂 Try changing the theme too😁"
+        }
+      }
+
+    </script>
+  </body>
+</html>
